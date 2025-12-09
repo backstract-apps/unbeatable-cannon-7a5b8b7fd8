@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: unbeatable-cannon-7a5b8b7fd8-srv
+spec:
+  selector:
+    app: unbeatable-cannon-7a5b8b7fd8
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
